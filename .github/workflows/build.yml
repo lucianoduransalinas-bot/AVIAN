@@ -17,8 +17,17 @@ jobs:
         with:
           gradle-version: 8.9
       - name: Build debug APK
-        run: gradle testDebugUnitTest assembleDebug --no-daemon
+        run: |
+          FOUND=$(find . -name settings.gradle.kts | head -n 1)
+          if [ -z "$FOUND" ]; then
+            echo "ERROR: no se encontro settings.gradle.kts. Falta subir el proyecto AVIAN al repositorio."
+            exit 1
+          fi
+          DIR=$(dirname "$FOUND")
+          echo "Proyecto encontrado en: $DIR"
+          cd "$DIR"
+          gradle testDebugUnitTest assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: AVIAN-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: "**/build/outputs/apk/debug/*.apk"
