@@ -1,0 +1,11 @@
+Fotografías locales de las aves.
+Ver CREDITOS_FOTOS.md en la raíz del proyecto: lista las 112 aves con su archivo (1.jpg a 112.jpg).
+Pon aquí una imagen JPG por especie, con el id de la especie como nombre:
+1.jpg = Cóndor andino, 2.jpg = Chucao, 3.jpg = Pingüino de Humboldt, 4.jpg = Carpintero negro,
+5.jpg = Picaflor gigante, 6.jpg = Flamenco chileno, 7.jpg = Queltehue, 8.jpg = Cisne de cuello negro,
+9.jpg = Zorzal, 10.jpg = Loica, 11.jpg = Tiuque, 12.jpg = Diuca,
+13.jpg = Pingüino de Magallanes, 14.jpg = Ñandú, 15.jpg = Cormorán yeco, 16.jpg = Pelícano,
+17.jpg = Garza grande, 18.jpg = Cernícalo, 19.jpg = Pitío, 20.jpg = Rayadito, 21.jpg = Tenca, 22.jpg = Picaflor chico.
+Usa solo fotos con licencia que permita distribuirlas (por ejemplo CC BY o CC BY-SA en Wikimedia Commons)
+y anota autor y licencia en CREDITOS_FOTOS.md. Reduce cada foto a ~1200 px de ancho para que la app pese poco.
+Si falta una foto, la ficha muestra un recuadro verde.

@@ -1,0 +1,61 @@
+# DEVELOPMENT_LOG
+
+## Etapa 1 — Fundamentos
+- Proyecto Android base, Compose, Material 3, tema verde bosque: IMPLEMENTADO (sin compilar aún)
+- Navegación inferior (Inicio, Enciclopedia, Colección, Identificar): IMPLEMENTADO (sin probar)
+- Pantalla de inicio: IMPLEMENTADO (sin probar)
+- Pantalla Identificar con aviso de "versión futura", sin resultados simulados: IMPLEMENTADO (sin probar)
+- GitHub Actions para generar APK: IMPLEMENTADO (sin ejecutar)
+
+## Etapa 2-3 (parcial) — Enciclopedia y base de datos
+- Room: entidad BirdSpecies, BirdDao, AvianDatabase, BirdRepository: IMPLEMENTADO (sin compilar)
+- 8 especies iniciales con ficha científica; todas con dataStatus "Por verificar": IMPLEMENTADO
+- Buscador (nombre común/científico) y filtro por familia: IMPLEMENTADO (sin probar)
+- Ficha de especie con insignia de conservación: IMPLEMENTADO (sin probar)
+- Fotos locales: PENDIENTE (hoy se muestra un recuadro; falta conseguir imágenes con licencia libre)
+
+## Etapa 4 — Funcionalidades
+- Entidades Favorite y Observation, CollectionDao, CollectionRepository: IMPLEMENTADO (sin compilar)
+- Favoritas (corazón en la ficha) y Mi colección con pestañas: IMPLEMENTADO (sin probar)
+- Observaciones con fecha y notas, eliminar registros, últimas observaciones en Inicio: IMPLEMENTADO (sin probar)
+- Identificar: selector de fotografía con previsualización, motor NoIdentifier (sin IA ni resultados simulados): IMPLEMENTADO (sin probar)
+- Ícono vectorial, 12 especies, prueba unitaria de SeedData: IMPLEMENTADO (prueba escrita, no ejecutada)
+
+## Versión 1.1 — Toque de regalo
+- Dedicatoria editable (core/common/Dedicatoria.kt): IMPLEMENTADO (sin probar)
+- Ave del día en Inicio (cambia cada día, offline): IMPLEMENTADO (sin probar)
+- Progreso "has observado X de N especies": IMPLEMENTADO (sin probar)
+- Trivia "¿Qué ave es?" con 8 preguntas aleatorias: IMPLEMENTADO (sin probar)
+
+## Versión 1.2
+- 10 especies nuevas (ahora 22): IMPLEMENTADO (prueba SeedDataTest las cubre; no ejecutada acá)
+- Modo oscuro automático según el celular: IMPLEMENTADO (sin probar)
+- Los datos nuevos se agregan sin borrar favoritas ni observaciones: IMPLEMENTADO (sin probar)
+
+## Versión 1.3 — Verificación (dic. 2026)
+- Estado de conservación contrastado con BirdLife/UICN: cóndor andino corregido de NT a VU; ñandú de NT a LC; pingüino de Magallanes LC y pelícano NT confirmados.
+- Pelícano: tamaño, distribución y conducta de pesca corregidos.
+- NO re-verificados aún: el resto de las especies y los demás campos (tamaños, hábitat, reproducción).
+- Plantilla de fotos y créditos: CREDITOS_FOTOS.md
+
+## Versión 1.4 — Aves de la Araucanía
+- 28 especies nuevas (ahora 50), la mayoría presentes en la Araucanía: IMPLEMENTADO (sin compilar)
+- Filtro "Araucanía" en la enciclopedia (lista ARAUCANIA_IDS): IMPLEMENTADO (sin probar)
+- Todas las especies nuevas "Por verificar", incluido su estado de conservación
+
+## Versión 1.5 — Todo el país y revisión de problemas
+- 27 especies nuevas (ahora 77): norte, altiplano, centro, austral e Isla de Pascua: IMPLEMENTADO (sin compilar)
+- Filtros por zona (Norte, Araucanía, Austral, Isla de Pascua): IMPLEMENTADO (sin probar)
+- Validación de datos: 77 ids consecutivos y sin repetidos, sin nombres comunes ni científicos duplicados: PROBADO (script)
+- Firma fija del APK (app/avian-debug.jks): IMPLEMENTADO. Primera vez hay que desinstalar la versión anterior; después se instala encima sin perder datos.
+- La migración destructiva de Room ahora solo aplica a la versión 1 (nunca entregada): IMPLEMENTADO
+
+## Versión 1.6 — 112 especies y revisión de problemas
+- 35 especies nuevas (costa, humedales, campo, ciudad, sur): IMPLEMENTADO (sin compilar)
+- Revisión estática (llaves y paréntesis balanceados, imports con declaración, ids consecutivos, nombres únicos): PROBADO (script)
+- Firma del APK: solo usa la llave fija si el archivo avian-debug.jks está en el repositorio, para que la compilación no falle si no se subió.
+- Pruebas unitarias nuevas: nombres comunes y científicos únicos, y zonas con ids existentes (se ejecutan en Actions).
+
+## Pendiente
+Fotos de las aves, verificar datos científicos, más especies, probar en celular y modo avión, generar APK de lanzamiento firmado.
+Nada está marcado como PROBADO: no se pudo compilar en el entorno de desarrollo.
